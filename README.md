@@ -7,13 +7,13 @@ screens, with a separate stage display for the people on stage.
 
 | System | Download |
 | --- | --- |
-| **Windows** 10 or 11, 64-bit | [Ratzon-Setup.exe](https://github.com/devpottershaus/ratzon-releases/releases/latest/download/Ratzon-Setup.exe) |
-| **Mac** with macOS 11 or later (Apple silicon and Intel) | [Ratzon.dmg](https://github.com/devpottershaus/ratzon-releases/releases/latest/download/Ratzon.dmg) |
-| **Linux**, 64-bit (Ubuntu 22.04, Debian 12, Fedora 36 or later) | [Ratzon-x86_64.AppImage](https://github.com/devpottershaus/ratzon-releases/releases/latest/download/Ratzon-x86_64.AppImage) or [Ratzon-linux-x86_64.tar.gz](https://github.com/devpottershaus/ratzon-releases/releases/latest/download/Ratzon-linux-x86_64.tar.gz) |
+| **Windows** 10 or 11, 64-bit | [Ratzon-Setup.exe](https://github.com/deveglantin/ratzon-releases/releases/latest/download/Ratzon-Setup.exe) |
+| **Mac** with macOS 11 or later (Apple silicon and Intel) | [Ratzon.dmg](https://github.com/deveglantin/ratzon-releases/releases/latest/download/Ratzon.dmg) |
+| **Linux**, 64-bit (Ubuntu 22.04, Debian 12, Fedora 36 or later) | [Ratzon-x86_64.AppImage](https://github.com/deveglantin/ratzon-releases/releases/latest/download/Ratzon-x86_64.AppImage) or [Ratzon-linux-x86_64.tar.gz](https://github.com/deveglantin/ratzon-releases/releases/latest/download/Ratzon-linux-x86_64.tar.gz) |
 
 These links always give the newest version. Windows without an installer:
-[Ratzon-windows.zip](https://github.com/devpottershaus/ratzon-releases/releases/latest/download/Ratzon-windows.zip).
-Earlier versions and what changed in each are on the [Releases](https://github.com/devpottershaus/ratzon-releases/releases) page.
+[Ratzon-windows.zip](https://github.com/deveglantin/ratzon-releases/releases/latest/download/Ratzon-windows.zip).
+Earlier versions and what changed in each are on the [Releases](https://github.com/deveglantin/ratzon-releases/releases) page.
 
 ## Installing
 
